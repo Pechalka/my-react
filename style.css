@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.todo-container {
+  max-width: 500px;
+  margin: 0 auto;
+  font-family: sans-serif;
+}
+.add-todo {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.add-todo input {
+  flex: 1;
+  padding: 8px;
+}
+button {
+  cursor: pointer;
+}
+.todo-list {
+  list-style: none;
+  padding: 0;
+}
+.todo-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+.todo-list li span {
+  cursor: pointer;
+  flex: 1;
+}
+.completed span {
+  text-decoration: line-through;
+  color: #888;
+}
